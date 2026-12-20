@@ -19,3 +19,44 @@
 @media(max-width:430px){.hero__actions{align-items:flex-start;flex-direction:column;gap:18px}.hero__meta{font-size:9px;gap:12px}.systems-map{max-height:300px}.area-grid{grid-template-columns:1fr}.area-card,.area-card:first-child{grid-column:span 1;min-height:225px}.footer-links{grid-template-columns:1fr 1fr}.footer-links>div:last-child{grid-column:span 2}.notice-band p{font-size:10px}.geo-panel{gap:12px;padding:17px 13px}.geo-code{width:42px;font-size:25px}.geo-panel p{max-width:230px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none}}
 .contact-status{display:inline-block;border:1px solid rgba(222,239,242,.35);padding:12px 14px;color:#c5d8df;font-size:9px;letter-spacing:.11em;font-weight:800}
+
+
+/* Original Chitalu logo integration */
+.brand__logo {
+  display: block;
+  width: 220px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.brand__context {
+  padding-left: 12px;
+  border-left: 1px solid #dce3e8;
+  color: #68798a;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.brand__logo-panel {
+  display: inline-flex;
+  background: #fff;
+  padding: 6px 9px;
+  border-radius: 2px;
+}
+
+.brand__logo--footer {
+  width: 205px;
+  height: auto;
+}
+
+@media (max-width: 760px) {
+  .brand__logo {
+    width: 165px;
+    height: 58px;
+  }
+  .brand__context {
+    padding-left: 7px;
+    font-size: 7px;
+  }
+}
